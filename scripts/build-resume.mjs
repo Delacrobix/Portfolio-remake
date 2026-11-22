@@ -33,6 +33,8 @@ const LINKS = [
 
 // Site content the résumé leaves out: experience bullets matching any of these.
 const OMITTED_BULLETS = [/pull requests/i];
+// Own products (by id) the résumé leaves out so it stays on one page.
+const OMITTED_PRODUCTS = ["cuanto-cuesta-el-estado"];
 
 // Résumé-only wording that the site itself does not show.
 const LABELS = {
@@ -132,6 +134,7 @@ function buildHtml(language, t, cache, videoCount, fontSizePt) {
       )
       .join("") +
     t.projects.products
+      .filter((product) => !OMITTED_PRODUCTS.includes(product.id))
       .map(
         (product) =>
           `<p class="product"><b>${escapeHtml(product.name)}</b> (${labels.ownProduct}). ${escapeHtml(product.text)}${

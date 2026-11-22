@@ -2,10 +2,11 @@ import { useTranslation } from "react-i18next";
 import Entry, { BulletList, EntryTitle } from "../components/Entry";
 import ExternalLink, { TEXT_LINK } from "../components/ExternalLink";
 import Section from "../components/Section";
+import cuantoCuestaImage from "../assets/images/products/cuanto-cuesta-el-estado.webp";
 import darkScoreImage from "../assets/images/products/dark-score.webp";
 
 // Screenshots or cover images of the products that have one, by product id.
-const PRODUCT_IMAGES = { "dark-score": darkScoreImage };
+const PRODUCT_IMAGES = { "dark-score": darkScoreImage, "cuanto-cuesta-el-estado": cuantoCuestaImage };
 
 /** Client work, followed by the author's own products with their image and links. */
 export default function Projects() {
@@ -37,7 +38,7 @@ export default function Projects() {
                 loading='lazy'
                 width='300'
                 height='158'
-                className='aspect-[40/21] w-[150px] rounded-md bg-rule object-cover'
+                className='aspect-[40/21] w-[150px] rounded-md border border-rule bg-rule object-cover'
               />
             )
           }>

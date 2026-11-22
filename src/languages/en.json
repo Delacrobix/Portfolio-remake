@@ -309,6 +309,12 @@
         "repo": "https://github.com/Delacrobix/dark-score"
       },
       {
+        "id": "cuanto-cuesta-el-estado",
+        "name": "¿Cuánto cuesta el Estado?",
+        "text": "Site that shows what the Colombian state costs, using official open data: budget, debt, pensions, contracts, Congress and public salaries, with every figure linked to its source. Astro and TypeScript, with data processed in Python. In Spanish.",
+        "url": "https://cuanto-cuesta-el-estado.jeffrey-rengifom.workers.dev"
+      },
+      {
         "id": "facturai",
         "name": "FacturAI",
         "text": "App that extracts the data from invoices and bank transfer receipts in photos or PDFs, using OCR and a LangGraph flow. FastAPI and React. Not yet released."

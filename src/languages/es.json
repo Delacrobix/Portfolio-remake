@@ -311,8 +311,12 @@
       {
         "id": "cuanto-cuesta-el-estado",
         "name": "¿Cuánto cuesta el Estado?",
-        "text": "Sitio que muestra cuánto cuesta el Estado colombiano con datos abiertos oficiales: presupuesto, deuda, pensiones, contratos, Congreso y salarios públicos, con cada cifra enlazada a su fuente. Astro y TypeScript, con datos procesados en Python.",
-        "url": "https://cuanto-cuesta-el-estado.jeffrey-rengifom.workers.dev"
+        "text": "Sitio de transparencia que muestra cuánto cuesta el Estado colombiano con datos abiertos oficiales. Cada cifra lleva su fuente, el conjunto de datos y la fecha de corte.",
+        "bullets": [
+          "Pipeline de datos en Python sobre 26 fuentes oficiales (datos.gov.co, DANE, Contraloría, SECOP II, SIGEP y el Congreso).",
+          "Sitio estático en Astro y TypeScript: páginas para 245 entidades nacionales, 283 congresistas y 33 departamentos, y un mapa interactivo con MapLibre hasta el nivel de municipio."
+        ],
+        "url": "https://cuantocuestaelestado.com"
       },
       {
         "id": "facturai",

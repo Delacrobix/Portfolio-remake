@@ -44,6 +44,7 @@ export default function Projects() {
           }>
           <EntryTitle>{product.name}</EntryTitle>
           <p className='mt-1 max-w-[40em] text-ink-2'>{product.text}</p>
+          {product.bullets && <BulletList items={product.bullets} />}
           {(product.url || product.repo) && (
             <p className='mt-3 flex flex-wrap gap-x-[22px] gap-y-2 text-[17px]'>
               {product.url && (

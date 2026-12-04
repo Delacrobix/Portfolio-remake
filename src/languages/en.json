@@ -311,8 +311,12 @@
       {
         "id": "cuanto-cuesta-el-estado",
         "name": "¿Cuánto cuesta el Estado?",
-        "text": "Site that shows what the Colombian state costs, using official open data: budget, debt, pensions, contracts, Congress and public salaries, with every figure linked to its source. Astro and TypeScript, with data processed in Python. In Spanish.",
-        "url": "https://cuanto-cuesta-el-estado.jeffrey-rengifom.workers.dev"
+        "text": "Transparency site that shows what the Colombian state costs, using official open data. Every figure carries its source, dataset and cut-off date. In Spanish.",
+        "bullets": [
+          "Python data pipeline over 26 official sources (datos.gov.co, DANE, the Comptroller's Office, SECOP II, SIGEP and Congress).",
+          "Static site in Astro and TypeScript: pages for 245 national entities, 283 members of Congress and 33 departments, plus an interactive MapLibre map down to the municipality level."
+        ],
+        "url": "https://cuantocuestaelestado.com"
       },
       {
         "id": "facturai",

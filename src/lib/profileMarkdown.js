@@ -54,7 +54,7 @@ export function buildProfileMarkdown({ t, language, articles, videos }) {
     if (project.bullets) bullets(project.bullets);
     if (project.text) lines.push(project.text, "");
   }
-  bullets(list("projects.products").map((product) => [`**${product.name}:** ${product.text}`, product.url, product.repo].filter(Boolean).join(" ")));
+  bullets(list("projects.products").map((product) => [`**${product.name}:** ${product.text}`, product.bullets?.join(" "), product.url, product.repo].filter(Boolean).join(" ")));
 
   heading(t("profile.links"));
   bullets([`${t("profile.site")}: ${SITE.url}`, `LinkedIn: ${SITE.linkedin}`, `GitHub: ${SITE.github}`, `Email: ${SITE.email}`]);

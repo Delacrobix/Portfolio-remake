@@ -55,7 +55,7 @@ export default function useSiteIndex(articles, videos) {
       })
     );
     list("projects.products").forEach((product, i) =>
-      add("projects", { title: product.name, text: product.text, targetId: `product-${i}` })
+      add("projects", { title: product.name, text: join(product.text, product.bullets), targetId: `product-${i}` })
     );
 
     for (const article of articles) {

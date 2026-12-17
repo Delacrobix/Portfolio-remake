@@ -127,9 +127,9 @@
         "position": "Elastic Stack engineer and technical writer",
         "company": "Kibernum, Elite Consulting Team. Contractor.",
         "bullets": [
-          "{{total}} technical articles with code on Elastic's official blogs: {{search}} on Search Labs since January 2025 and {{obs}} on Observability Labs since April 2026.",
+          "More than {{roughTotal}} technical articles with code on Elastic's official blogs: on Search Labs since January 2025 and on Observability Labs since April 2026.",
           "{{videos}} video tutorials on Elasticsearch and LLM applications.",
-          "More than 45 pull requests merged into Elastic's example repositories.",
+          "More than 45 pull requests merged into Elastic's repositories.",
           "Elasticsearch consulting projects for US clients."
         ],
         "tags": [
@@ -288,6 +288,22 @@
         "text": "Took part in rewriting the documentation for Painless, Elasticsearch's scripting language: tutorials, syntax and troubleshooting pages."
       },
       {
+        "period": "Dec 2024",
+        "name": "OneLake connector for Elasticsearch",
+        "client": "Elastic.",
+        "text": "Python connector that syncs files from Microsoft OneLake into Elasticsearch, built on Elastic's connectors framework for an Elasticsearch Labs article. Submitted as a pull request to Elastic's connectors repository; not merged.",
+        "links": [
+          {
+            "label": "Pull request on GitHub",
+            "url": "https://github.com/elastic/connectors/pull/3057"
+          },
+          {
+            "label": "Article",
+            "url": "https://www.elastic.co/search-labs/blog/ingesting-data-with-onelake-part-ii"
+          }
+        ]
+      },
+      {
         "period": "Nov 2024",
         "name": "Swiftype to Elasticsearch migration",
         "client": "US insurance brokerage.",
@@ -299,7 +315,7 @@
       {
         "id": "vatio",
         "name": "Vatio",
-        "text": "Energy web app for Colombian households. FastAPI and React, with automated tests on every deploy."
+        "text": "Web app that shows Colombian households how much electricity each appliance uses and what it costs, using their utility's actual rate for their socioeconomic tier. It compares the estimate with their bills and shows how much changing a habit would save."
       },
       {
         "id": "dark-score",
@@ -319,8 +335,8 @@
         "url": "https://cuantocuestaelestado.com"
       },
       {
-        "id": "facturai",
-        "name": "FacturAI",
+        "id": "sin-digitar",
+        "name": "Sin Digitar",
         "text": "App that extracts the data from invoices and bank transfer receipts in photos or PDFs, using OCR and a LangGraph flow. FastAPI and React. Not yet released."
       }
     ],

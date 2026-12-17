@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-12-17",
   "views": {
     "total": 52646,
     "retrievedAt": "2026-11-12"
@@ -429,6 +429,56 @@
     }
   ],
   "obs": [
+    {
+      "title": "OpenTelemetry monitoring: Cut metrics storage by 57% | Elastic Observability Labs",
+      "description": "nfrastructure monitoring with OpenTelemetry on 20 Kubernetes nodes: the collection interval cut more storage than any collector layout did.",
+      "coverImage": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blte136ac14702873b7/6b2196f97d5ac849a2a31f88/image3.png",
+      "link": "https://www.elastic.co/observability-labs/blog/opentelemetry-collector-storage-cost-kubernetes",
+      "publishedAt": "2026-12-15T19:36:59.000Z",
+      "authors": [
+        "Jeffrey Rengifo"
+      ]
+    },
+    {
+      "title": "OpenTelemetry logging in Elastic for five languages | Elastic Observability Labs",
+      "description": "OpenTelemetry logging in Python, Node.js, Java, Go and .NET: two environment variables to the Managed OTLP endpoint, no code changes in three SDKs.",
+      "coverImage": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt4fa2920f580ee83a/6b1ff8183cb596417a814c1e/image9.png",
+      "link": "https://www.elastic.co/observability-labs/blog/opentelemetry-logging-managed-otlp",
+      "publishedAt": "2026-12-14T06:06:13.000Z",
+      "authors": [
+        "Jeffrey Rengifo"
+      ]
+    },
+    {
+      "title": "Structured Python logs with OpenTelemetry and Elastic | Elastic Observability Labs",
+      "description": "Move Python logs from print() to structured Python logs with OpenTelemetry, then find the deliveries that actually failed with one ES|QL filter.",
+      "coverImage": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt749291c56ffb4d32/6b1a7c00dbf991716d0fc8d3/image7.png",
+      "link": "https://www.elastic.co/observability-labs/blog/structured-python-logs-opentelemetry",
+      "publishedAt": "2026-12-10T10:15:47.000Z",
+      "authors": [
+        "Jeffrey Rengifo"
+      ]
+    },
+    {
+      "title": "DORA metrics from OpenTelemetry CI/CD data with ES|QL | Elastic Observability Labs",
+      "description": "Four hours of CI/CD data in Elastic gave 23 deployments or 45, and an 18.2% or 13.6% change failure rate. See which definition produced each DORA metric.",
+      "coverImage": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt3557576640161536/6b1984474541cd305b3a8330/image10.jpg",
+      "link": "https://www.elastic.co/observability-labs/blog/dora-metrics-opentelemetry-cicd-esql",
+      "publishedAt": "2026-12-09T16:38:30.000Z",
+      "authors": [
+        "Jeffrey Rengifo"
+      ]
+    },
+    {
+      "title": "Kibana log analysis: Find the replica behind an error spike | Elastic Observability Labs",
+      "description": "Discover Patterns, ES|QL CHANGE_POINT and log rate analysis cut 137,306 log lines to the config line that broke checkout, with no deploy to blame.",
+      "coverImage": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt7ed8d036c8982bd1/6b0fdcd8afd7861da6b3eebf/image2.png",
+      "link": "https://www.elastic.co/observability-labs/blog/error-spike-root-cause-kibana-logs",
+      "publishedAt": "2026-12-02T15:30:00.000Z",
+      "authors": [
+        "Jeffrey Rengifo"
+      ]
+    },
     {
       "title": "AI agent observability: LLM tracing with OpenTelemetry | Elastic Observability Labs",
       "description": "Three model calls took 92% of a 10-second request. AI agent observability with LangChain traces, and whether a cheaper model actually helps.",

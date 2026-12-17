@@ -5,6 +5,7 @@ import videos from "../data/videos.json";
 import useLabsData from "../hooks/useLabsData";
 import useSiteCommands from "../hooks/useSiteCommands";
 import useSiteIndex from "../hooks/useSiteIndex";
+import { roundDownTo } from "../lib/format";
 import Areas from "../sections/areas";
 import Articles from "../sections/articles";
 import Awards from "../sections/awards";
@@ -26,6 +27,7 @@ export default function Portfolio() {
   const searchCount = articles.filter((article) => article.lab === "search").length;
   const counts = {
     total: articles.length,
+    roughTotal: roundDownTo(articles.length - 1, 5),
     search: searchCount,
     obs: articles.length - searchCount,
     videos: videos.length,

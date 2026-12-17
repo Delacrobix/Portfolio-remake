@@ -22,6 +22,15 @@ export default function Projects() {
           <p className='mt-0.5 text-ink-2'>{project.client}</p>
           {project.bullets && <BulletList items={project.bullets} />}
           {project.text && <p className='mt-3 max-w-[40em]'>{project.text}</p>}
+          {project.links && (
+            <p className='mt-3 flex flex-wrap gap-x-[22px] gap-y-2 text-[17px]'>
+              {project.links.map((link) => (
+                <ExternalLink key={link.url} href={link.url} className={TEXT_LINK}>
+                  {link.label}
+                </ExternalLink>
+              ))}
+            </p>
+          )}
         </Entry>
       ))}
 

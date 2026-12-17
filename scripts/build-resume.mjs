@@ -10,6 +10,7 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { roundDownTo } from "../src/lib/format.js";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 // Written to public/ so each file keeps a plain, stable URL: https://jeffrm.com/jeffrey-rengifo-cv-en.pdf
@@ -35,6 +36,8 @@ const LINKS = [
 const OMITTED_BULLETS = [/pull requests/i];
 // Own products (by id) the résumé leaves out so it stays on one page.
 const OMITTED_PRODUCTS = ["cuanto-cuesta-el-estado"];
+// Client projects (by name) the résumé leaves out so it stays on one page.
+const OMITTED_PROJECTS = [/OneLake/];
 
 // Résumé-only wording that the site itself does not show.
 const LABELS = {
@@ -87,6 +90,7 @@ function buildHtml(language, t, cache, videoCount, fontSizePt) {
   const labels = LABELS[language];
   const counts = {
     total: cache.search.length + cache.obs.length,
+    roughTotal: roundDownTo(cache.search.length + cache.obs.length - 1, 5),
     search: cache.search.length,
     obs: cache.obs.length,
     videos: videoCount,
@@ -124,6 +128,7 @@ function buildHtml(language, t, cache, videoCount, fontSizePt) {
 
   const projects =
     t.projects.list
+      .filter((project) => !OMITTED_PROJECTS.some((pattern) => pattern.test(project.name)))
       .map((project) =>
         entry({
           title: project.name,

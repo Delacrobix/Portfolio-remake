@@ -127,9 +127,9 @@
         "position": "Ingeniero de Elastic Stack y escritor técnico",
         "company": "Kibernum, Elite Consulting Team. Contratista.",
         "bullets": [
-          "{{total}} artículos técnicos con código en los blogs oficiales de Elastic: {{search}} en Search Labs desde enero de 2025 y {{obs}} en Observability Labs desde abril de 2026.",
+          "Más de {{roughTotal}} artículos técnicos con código en los blogs oficiales de Elastic: en Search Labs desde enero de 2025 y en Observability Labs desde abril de 2026.",
           "{{videos}} videotutoriales sobre Elasticsearch y aplicaciones con LLM.",
-          "Más de 45 pull requests aceptados en los repositorios de ejemplos de Elastic.",
+          "Más de 45 pull requests aceptados en los repositorios de Elastic.",
           "Proyectos de consultoría con Elasticsearch para clientes de EE. UU."
         ],
         "tags": [
@@ -288,6 +288,22 @@
         "text": "Participación en la reescritura de la documentación de Painless, el lenguaje de scripting de Elasticsearch: tutoriales, sintaxis y páginas de solución de errores."
       },
       {
+        "period": "Dic 2024",
+        "name": "Conector de OneLake para Elasticsearch",
+        "client": "Elastic.",
+        "text": "Conector en Python que sincroniza archivos de Microsoft OneLake con Elasticsearch, hecho sobre el framework de conectores de Elastic para un artículo de Elasticsearch Labs. Lo propuse como pull request en el repositorio de conectores de Elastic; no fue fusionado.",
+        "links": [
+          {
+            "label": "Pull request en GitHub",
+            "url": "https://github.com/elastic/connectors/pull/3057"
+          },
+          {
+            "label": "Artículo",
+            "url": "https://www.elastic.co/search-labs/blog/ingesting-data-with-onelake-part-ii"
+          }
+        ]
+      },
+      {
         "period": "Nov 2024",
         "name": "Migración de Swiftype a Elasticsearch",
         "client": "Correduría de seguros de EE. UU.",
@@ -299,7 +315,7 @@
       {
         "id": "vatio",
         "name": "Vatio",
-        "text": "Aplicación web de energía para hogares colombianos. FastAPI y React, con pruebas automáticas en cada despliegue."
+        "text": "Aplicación web que le muestra a un hogar colombiano cuánta energía gasta cada aparato y cuánto le cuesta, con la tarifa real de su empresa de energía y su estrato. Compara el estimado con las facturas y muestra cuánto se ahorraría al cambiar un hábito."
       },
       {
         "id": "dark-score",
@@ -319,8 +335,8 @@
         "url": "https://cuantocuestaelestado.com"
       },
       {
-        "id": "facturai",
-        "name": "FacturAI",
+        "id": "sin-digitar",
+        "name": "Sin Digitar",
         "text": "Aplicación que extrae los datos de facturas y comprobantes de transferencia a partir de fotos o PDF, con OCR y un flujo en LangGraph. FastAPI y React. Aún no publicada."
       }
     ],

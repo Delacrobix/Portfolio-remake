@@ -1,5 +1,5 @@
 import { SITE } from "../config/site";
-import { formatDate } from "./format";
+import { formatDate, roundDownTo } from "./format";
 
 const LATEST_ARTICLES = 10;
 const stripTags = (text) => text.replace(/<[^>]+>/g, "");
@@ -9,6 +9,7 @@ export function buildProfileMarkdown({ t, language, articles, videos }) {
   const list = (key, options) => t(key, { returnObjects: true, ...options });
   const counts = {
     total: articles.length,
+    roughTotal: roundDownTo(articles.length - 1, 5),
     search: articles.filter((article) => article.lab === "search").length,
     obs: articles.filter((article) => article.lab === "obs").length,
     videos: videos.length,
@@ -53,6 +54,7 @@ export function buildProfileMarkdown({ t, language, articles, videos }) {
     lines.push(`### ${project.name}`, "", `${project.client} ${project.period}.`, "");
     if (project.bullets) bullets(project.bullets);
     if (project.text) lines.push(project.text, "");
+    if (project.links) lines.push(project.links.map((link) => `[${link.label}](${link.url})`).join(" · "), "");
   }
   bullets(list("projects.products").map((product) => [`**${product.name}:** ${product.text}`, product.bullets?.join(" "), product.url, product.repo].filter(Boolean).join(" ")));
 
